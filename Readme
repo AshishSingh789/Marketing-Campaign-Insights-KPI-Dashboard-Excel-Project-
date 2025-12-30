@@ -1,0 +1,44 @@
+# 📊 Marketing Campaign Insights & KPI Dashboard (Excel Project)
+
+### 🚀 Project Overview
+This project analyzes marketing campaign performance using **Microsoft Excel** and presents insights through an interactive dashboard.
+
+It helps stakeholders:
+- Understand revenue contribution by marketing channels
+- Measure campaign ROI and cost efficiency
+- Analyze regional performance
+- Track overall marketing effectiveness
+
+---
+
+## ✅ Key Objectives
+- Build a clean and realistic marketing dataset
+- Perform KPI calculations
+- Create Pivot Tables for analytics
+- Design a professional dashboard for decision-making
+
+---
+
+## 🗂️ Dataset Description
+Dataset contains **200+ campaign records** with the following fields:
+
+| Column | Description |
+|--------|-------------|
+| Campaign_ID | Unique campaign identifier |
+| Campaign_Name | Campaign name |
+| Channel | Marketing platform (Google, Facebook, Email, etc.) |
+| Region | Region of campaign |
+| Target_Audience | User group targeted |
+| Start_Date / End_Date | Campaign duration |
+| Budget | Marketing spend |
+| Impressions | Reach |
+| Clicks | User clicks |
+| Leads | Lead generated |
+| Conversions | Successful outcomes |
+| Revenue | Revenue generated |
+
+---
+
+## 🧮 KPIs Calculated
+
+### **Performance Metrics**
